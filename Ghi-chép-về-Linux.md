@@ -1,0 +1,1 @@
+Các ghi chép hữu ích về linux
