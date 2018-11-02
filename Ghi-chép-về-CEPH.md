@@ -18,5 +18,5 @@ Các ghi chép về CEPH, bao gồm:
    rbd -p ten_pools ls -l
    ```
 
-Ví dụ: `rbd -p volumes ls -l`. Trong đó `volumes` là tên pool RDB đã tạo trước đó.
+  - Ví dụ: `rbd -p volumes ls -l`. Trong đó `volumes` là tên pool RDB đã tạo trước đó.
 
