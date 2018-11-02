@@ -12,13 +12,12 @@ Các ghi chép về CEPH, bao gồm:
    ```sh
   ceph osd pool ls
    ```
+- Lệnh liệt kê các images trong RDB
 
-  - Kết quả:
-    ```
-    root@ceph1 ~]# ceph osd pool ls
-    rbd
-    images
-    volumes
-    ```
+```sh
+rbd -p ten_pools ls -l
+```
+
+Ví dụ: `rbd -p volumes ls -l`
 
 
