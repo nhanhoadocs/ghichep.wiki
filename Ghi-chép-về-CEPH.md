@@ -13,10 +13,9 @@ Các ghi chép về CEPH, bao gồm:
   ceph osd pool ls
    ```
 
- - Kết quả:
-
+  - Kết quả:
     ```
-   [root@ceph1 ~]# ceph osd pool ls
+    root@ceph1 ~]# ceph osd pool ls
     rbd
     images
     volumes
