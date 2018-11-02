@@ -15,7 +15,7 @@ Các ghi chép về CEPH, bao gồm:
 - Lệnh liệt kê các images trong RDB. Kết quả trả về là danh sách các images RDB được tạo trong pool.
 
    ```sh
-   rbd -p ten_pool ls -l
+   rbd -p <ten_pool> ls -l
    ```
   Trong đó: 
   - `ten_pool`: Đây là tên của pool được tạo trước đó.
@@ -23,6 +23,8 @@ Các ghi chép về CEPH, bao gồm:
 - Lệnh xem thông tin của một images trong RDB pool
 
   ```sh
-  rbd -p ten_pools info ID_images_thuoc_pool
+  rbd -p <ten_pools> info <ID_images>
   ```
-
+  Trong đó:
+  - `ten_pool`: là tên của pools chứa RBD images cần xem.
+  - `ID_images`: ID của images được show trong một pool trước đó.
