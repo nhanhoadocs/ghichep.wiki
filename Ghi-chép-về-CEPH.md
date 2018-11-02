@@ -9,16 +9,17 @@ Các ghi chép về CEPH, bao gồm:
 
 - Lệnh kiểm tra các pool đang có trong CEPH Cluser
 
-```sh
- ceph osd pool ls
-```
+   ```sh
+  ceph osd pool ls
+   ```
 
 - Kết quả:
-```
-[root@ceph1 ~]# ceph osd pool ls
-rbd
-images
-volumes
-```
+
+    ```
+   [root@ceph1 ~]# ceph osd pool ls
+    rbd
+    images
+    volumes
+    ```
 
 
