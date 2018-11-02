@@ -14,6 +14,7 @@ Các ghi chép về CEPH, bao gồm:
 ```
 
 - Kết quả:
+```
 [root@ceph1 ~]# ceph osd pool ls
 rbd
 images
