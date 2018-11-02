@@ -22,7 +22,7 @@ Các ghi chép về CEPH, bao gồm:
 
 - Lệnh xem thông tin của một images trong RDB pool
 
-```sh
-rbd -p ten_pools info ID_images_thuoc_pool
-```
+  ```sh
+  rbd -p ten_pools info ID_images_thuoc_pool
+  ```
 
