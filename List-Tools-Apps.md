@@ -14,7 +14,7 @@
 
 ### Quản lý mã nguồn, tài liệu
 - Github | https://github.com/
-- Github desktop | [1]
+- Github desktop | Link [1]
 
 ## 2. Các công cụ làm việc nhóm
 ###  Quản lý task: 
