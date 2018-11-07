@@ -1,4 +1,6 @@
-# Các công cụ, phần mềm được team cloud tại Nhân Hòa sử dụng
+# Danh sách phần mềm
+- Đây là nơi liệt kê các công cụ, phần mềm được team cloud tại Nhân Hòa sử dụng trong quá trình làm việc. 
+- Trao đổi hoặc đóng góp xin vui lòng liên hệ: congtt@nhanhoa.com.vn
 
 ## 1. Danh sách các phần mềm cơ  bản
 
