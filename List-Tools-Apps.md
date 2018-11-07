@@ -1,20 +1,29 @@
-## Các công cụ, phần mềm được team cloud tại Nhân Hòa sử dụng
+# Các công cụ, phần mềm được team cloud tại Nhân Hòa sử dụng
 
-# 1. Danh sách các phần mềm cơ  bản
+## 1. Danh sách các phần mềm cơ  bản
 
-## Capture màn hình 
-- http://app.prntscr.com/ 
-##  SSH 
-- https://www.putty.org/
-- https://mobaxterm.mobatek.net/
+### Capture màn hình 
+- Chụp ảnh màn hình | http://app.prntscr.com/ 
 
-##  Phần mềm tạo máy ảo
-  - Vmware Workstatipn
+###  SSH 
+- SSH Cơ bản  https://www.putty.org/
+- SSH và các tools nâng cao: https://mobaxterm.mobatek.net/
 
-# 2. Các công cụ làm việc nhóm
-##  Quản lý task: 
-- https://trello.com/
-##  Chat - cộng tác: 
+###  Phần mềm tạo máy ảo
+- Vmware Workstation
+
+### Quản lý mã nguồn, tài liệu
+- Github | https://github.com/
+- Github desktop | [1]
+
+## 2. Các công cụ làm việc nhóm
+###  Quản lý task: 
+- Công cụ quản lý task, issue |  https://trello.com/
+
+###  Chat - cộng tác: 
 - Telegram 
 - Slack
 
+# Link
+[1]: https://github-windows.s3.amazonaws.com/GitHubSetup.exe
+[2]: http://app.prntscr.com/ 
