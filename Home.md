@@ -1,1 +1,1 @@
-Welcome to the ghichep wiki!
+[Ghi chép về Ceph](https://github.com/nhanhoadocs/ghichep/wiki/Ghi-ch%C3%A9p-v%E1%BB%81-CEPH)
