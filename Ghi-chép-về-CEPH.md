@@ -39,12 +39,18 @@ ceph-deploy new {host}
 ```
 
 - Tạo mới Node MGR
+```sh 
 
 - Xóa node MGR
 
 - Push config mới qua các node client 
 ```sh 
 ceph-deploy --overwrite-conf config push {host}
+```
+
+- Tạo mới node RGW
+```sh 
+ceph-deploy rgw create {host}
 ```
 
 - Push key qua client 
@@ -64,17 +70,17 @@ systemctl restart ceph-osd@{osd-id}
 
 - MDS
 ```sh 
-systemctl restart 
+systemctl restart ceph-mds@$(hostname)
 ```
 
 - RGW
 ```sh 
-systemctl restart
+systemctl status ceph-radosgw@rgw.$(hostname).service
 ```
 
 - MGR
 ```sh 
-systemctl restart 
+systemctl restart ceph-mgr@$(hostname)
 ```
 
 ## Kiểm tra trạng thái hệ thống 
@@ -305,6 +311,11 @@ rbd snap purge {pool-name}/{images}
 ```
 
 ## Các lệnh thao tác đối với Object
+
+- Show toàn bộ pool name 
+```sh 
+rados lspools
+```
 
 - Show toàn bộ Object trên cụm 
 ```sh 
