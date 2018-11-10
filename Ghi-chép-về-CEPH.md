@@ -1,6 +1,5 @@
 ![](https://i.imgur.com/oNi9e15.png) 
-<center><h1 style="color:Tomato;">Ceph - Các lệnh hay dùng</h1></center>
-----
+---
 
 # Các lệnh cơ bản
 
