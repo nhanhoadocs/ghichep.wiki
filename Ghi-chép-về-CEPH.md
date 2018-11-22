@@ -40,7 +40,7 @@ ceph-deploy new {host}
 
 - Tạo mới Node MGR
 ```sh 
-
+```
 - Xóa node MGR
 
 - Push config mới qua các node client 
@@ -405,6 +405,10 @@ ceph pg repair {pg-id}
 ```
 
 # Các lệnh nâng cao 
+- Show config trong file ceph.conf của Ceph 
+```sh 
+ceph-conf --show-conf
+```
 
 - Show toàn bộ config của Ceph 
 ```sh 
