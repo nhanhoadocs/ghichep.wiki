@@ -562,6 +562,21 @@ printf("SUM :\t"); for (i in poollist) printf("%s\t",sumpool[i]); printf("|\n");
 }'
 ```
 
+## Lấy thông tin sử dụng thực tế và đã cấp của pool
+```sh
+pool="volumes"
+echo > size.txt 
+for vol in $(rbd ls $pool)
+do
+real=$(rbd diff $pool/$vol | awk '{SUM += $2} END {print SUM/1024/1024 }')
+capa=$(rbd info $pool/$vol | grep size | awk '{print $2}' | cut -d 'G' -f1)
+echo "$pool/$vol $real $capa" >> capa.txt
+done
+sum_real=$(cat capa.txt| awk '{SUM += $2} END {print SUM/1024} MB')
+sum_capa=$(cat capa.txt| awk '{SUM += $3} END {print SUM} GB')
+echo -e "SUM_REAL:$sum_real GB\nSUM_CAPACITY:$sum_capa GB"
+```
+
 ## Map Image RBD trên Client 
 
 Map rbd như 1 Block Device
