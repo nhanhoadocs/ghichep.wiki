@@ -438,6 +438,15 @@ ceph osd rm-<flag> <osd-id>
 - noin
 - noout
 
+- Thực hiện add thêm ổ đối với cụm Ceph đang chạy 
+```sh 
+ceph osd reweight osd.{osd-id} {weight1} 
+ceph osd crush reweight osd.{osd-id} {weight2}
+```
+Trong đó: 
+    - {weight1}: Recommend là % sử dụng của cụm tương ứng với %use mà chúng ta muốn đẩy vào ổ mới 
+    - {weight2}: Là dung lượng thực tế của ổ tính theo TiB, Ceph sẽ dựa trên tham số này để định lượng data đẩy vào OSD sau này 
+
 ## Show config ceph
 - Show config trong file ceph.conf của Ceph 
 ```sh 
