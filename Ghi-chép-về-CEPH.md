@@ -119,7 +119,33 @@ rados df
 
 - Kiểm tra thông tin các module của MGR
 ```sh 
-ceph mgr dump 
+[root@ceph1 ~]# ceph mgr dump
+{
+    "epoch": 20171,
+    "active_gid": 94098,
+    "active_name": "ceph1",
+    "active_addr": "10.10.10.33:6806/1561",
+    "available": true,
+    "standbys": [],
+    "modules": [
+        "balancer",
+        "restful",
+        "status"
+    ],
+    "available_modules": [
+        "balancer",
+        "dashboard",
+        "influx",
+        "localpool",
+        "prometheus",
+        "restful",
+        "selftest",
+        "status",
+        "zabbix"
+    ],
+    "services": {}
+}
+[root@ceph1 ~]#
 ```
 
 - Enable các module MGR (zabbix, dashboard,...)
@@ -131,8 +157,27 @@ mgr module enable {module}
 
 - Hiển thị trạng thái các OSD trong cụm 
 ```sh 
-ceph osd stat
+[root@ceph1 ~]# ceph osd stat
+9 osds: 9 up, 9 in
 ```
+
+- Hiển thị tình trạng used, r/w, state của các osd 
+```sh 
+[root@ceph1 ~]# ceph osd status
++----+-------+-------+-------+--------+---------+--------+---------+-----------+
+| id |  host |  used | avail | wr ops | wr data | rd ops | rd data |   state   |
++----+-------+-------+-------+--------+---------+--------+---------+-----------+
+| 0  | ceph1 | 3896M |  138G |    0   |     0   |    0   |     0   | exists,up |
+| 1  | ceph1 | 3511M |  146G |    0   |     0   |    0   |     0   | exists,up |
+| 2  | ceph1 | 3158M |  146G |    0   |     0   |    0   |     0   | exists,up |
+| 3  | ceph2 | 3750M |  146G |    0   |     0   |    0   |     0   | exists,up |
+| 4  | ceph2 | 3444M |  146G |    0   |     0   |    0   |     0   | exists,up |
+| 5  | ceph2 | 4023M |  146G |    0   |     0   |    0   |     0   | exists,up |
+| 6  | ceph3 | 3662M |  146G |    0   |     0   |    0   |     0   | exists,up |
+| 7  | ceph3 | 3741M |  146G |    0   |     0   |    0   |     0   | exists,up |
+| 8  | ceph3 | 3244M |  146G |    0   |  2457   |    0   |     0   | exists,up |
++----+-------+-------+-------+--------+---------+--------+---------+-----------+
+``` 
 
 - Hiển thị Crushmap OSD 
 ```sh 
