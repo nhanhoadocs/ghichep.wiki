@@ -340,6 +340,11 @@ rbd clone {pool-name}/{images}@{snap-name} {pool-name}/{child-images}
 rbd children {pool-name}/{images}@{snap-name}
 ```
 
+- Tách hẳn images mới ra khỏi images parent 
+```sh 
+rbd flatten {pool-name}/{child-images}
+```
+
 - Unprotect bản snapshot 
 ```sh 
 rbd snap unprotect {pool-name}/{images}@{snap-name}
