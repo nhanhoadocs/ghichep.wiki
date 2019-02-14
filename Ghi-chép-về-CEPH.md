@@ -155,6 +155,30 @@ mgr module enable {module}
 
 ## Các lệnh thao tác với OSD 
 
+- Kiểm tra OSD được create từ BlockDevice lvm nào 
+```sh 
+ceph-volume lvm list
+```
+    > Output 
+    ```sh 
+    ====== osd.1 =======
+
+    [block]    /dev/ceph-3622c3ad-e4e5-4bdb-9399-1934becdae8f/osd-block-7e929d2e-5026-4590-8abd-c596d7e3e2e0
+
+        type                      block
+        osd id                    1
+        cluster fsid              7d3f2102-face-4012-a616-372615f2f54f
+        cluster name              ceph
+        osd fsid                  7e929d2e-5026-4590-8abd-c596d7e3e2e0
+        encrypted                 0
+        cephx lockbox secret      
+        block uuid                BYR5va-JZrp-qfWV-rngf-iazj-CEdN-A3SShX
+        block device              /dev/ceph-3622c3ad-e4e5-4bdb-9399-1934becdae8f/osd-block-7e929d2e-5026-4590-8abd-c596d7e3e2e0
+        vdo                       0
+        crush device class        None
+        devices                   /dev/sdc
+    ```
+
 - Hiển thị trạng thái các OSD trong cụm 
 ```sh 
 [root@ceph1 ~]# ceph osd stat
