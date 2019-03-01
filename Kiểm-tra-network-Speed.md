@@ -1,7 +1,6 @@
 # Mô hình 
-![](http://prntscr.com/mrpvp7) 
+![1](https://i.imgur.com/SZETxcQ.png) 
 
-<img src="http://prntscr.com/mrpvp7">
 ---
 ### Trên Server
 
@@ -49,7 +48,7 @@ systemctl stop firewalld
 iperf -c 192.168.20.159 -i1 -t 100 -m
 ```
 
-![1](http://prntscr.com/mrpyxh) 
+![2](https://i.imgur.com/yqbbdsr.png) 
 
 Bandwidth được đẩy lên ~9,3 Gbits/sec nghĩa là card 10GB đã chuẩn.
 
@@ -57,10 +56,10 @@ Bandwidth được đẩy lên ~9,3 Gbits/sec nghĩa là card 10GB đã chuẩn.
 
 - Trên client, interface sẽ có Outgoing traffic ~9 Gbits/sec
 
-![1](http://prntscr.com/mrq5md) 
+![3](https://i.imgur.com/pVcEgEl.png) 
 
 - Trên server, interface sẽ có Incoming traffic
 
-![1](http://prntscr.com/mrq6g9) 
+![4](https://i.imgur.com/pyoZNeg.png) 
 
 Kết quả như trên nghĩa là 2 card 10G trên Client và Server đã OK.
