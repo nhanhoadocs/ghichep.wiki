@@ -1,8 +1,11 @@
 # Mô hình 
-![](http://prntscr.com/mrpvp7) 
+![1](http://prntscr.com/mrpvp7) 
+
 ---
 ### Trên Server
+
 IP : 192.168.20.159
+
 OS : Centos 7
 
 - Cài đặt phần mềm kiểm tra : 
@@ -22,7 +25,9 @@ systemctl stop firewalld
 ```
 
 ### Trên Client 
+
 IP : 192.168.20.159
+
 OS : Centos 7
 
 - Cài đặt phần mềm kiểm tra : 
@@ -43,7 +48,7 @@ systemctl stop firewalld
 iperf -c 192.168.20.159 -i1 -t 100 -m
 ```
 
-![](http://prntscr.com/mrpyxh) 
+![1](http://prntscr.com/mrpyxh) 
 
 Bandwidth được đẩy lên ~9,3 Gbits/sec nghĩa là card 10GB đã chuẩn.
 
@@ -51,10 +56,10 @@ Bandwidth được đẩy lên ~9,3 Gbits/sec nghĩa là card 10GB đã chuẩn.
 
 - Trên client, interface sẽ có Outgoing traffic ~9 Gbits/sec
 
-![](http://prntscr.com/mrq5md) 
+![1](http://prntscr.com/mrq5md) 
 
 - Trên server, interface sẽ có Incoming traffic
 
-![](http://prntscr.com/mrq6g9) 
+![1](http://prntscr.com/mrq6g9) 
 
 Kết quả như trên nghĩa là 2 card 10G trên Client và Server đã OK.
