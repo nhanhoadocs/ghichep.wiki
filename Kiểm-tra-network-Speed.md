@@ -1,6 +1,7 @@
 # Mô hình 
-![1](http://prntscr.com/mrpvp7) 
+![](http://prntscr.com/mrpvp7) 
 
+<img src="http://prntscr.com/mrpvp7">
 ---
 ### Trên Server
 
