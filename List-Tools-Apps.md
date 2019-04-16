@@ -7,9 +7,9 @@
 ### Capture màn hình 
 - Chụp ảnh màn hình | http://app.prntscr.com/ 
 
-###  SSH 
-- SSH Cơ bản  https://www.putty.org/
-- SSH và các tools nâng cao: https://mobaxterm.mobatek.net/
+### Các phần mềm dùng cho SSH 
+- SSH Cơ bản" | [9]
+- SSH và các tools nâng cao, khuyến cáo nên dung: | [8]
 
 ###  Phần mềm tạo máy ảo
 - Vmware Workstation
@@ -37,3 +37,5 @@
 [5]: https://trello.com/
 [6]: https://telegram.org/
 [7]: https://slack.com/
+[8]: https://mobaxterm.mobatek.net/
+[9]: https://www.putty.org/
