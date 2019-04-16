@@ -15,7 +15,7 @@
 - Vmware Workstation
 
 ### Quản lý mã nguồn, tài liệu
-- Github | https://github.com/
+- Github | [4]
 - Github desktop | Link [1]
 
 ### Công cụ vẽ các mô hình, diagram
@@ -23,13 +23,17 @@
 
 ## 2. Các công cụ làm việc nhóm
 ###  Quản lý task: 
-- Công cụ quản lý task, issue |  https://trello.com/
+- Công cụ quản lý task, issue | [5]
 
 ###  Chat - cộng tác: 
-- Telegram 
-- Slack
+- Telegram | [6]
+- Slack | [7] 
 
 # Link
 [1]: https://github-windows.s3.amazonaws.com/GitHubSetup.exe
 [2]: http://app.prntscr.com/ 
 [3]: http://draw.io
+[4]: https://github.com/
+[5]: https://trello.com/
+[6]: https://telegram.org/
+[7]: https://slack.com/
