@@ -5,11 +5,11 @@
 ## 1. Danh sách các phần mềm cơ  bản
 
 ### Capture màn hình 
-- Chụp ảnh màn hình | http://app.prntscr.com/ 
+- Chụp ảnh màn hình trên windows: [10]
 
 ### Các phần mềm dùng cho SSH 
-- SSH Cơ bản" | [9]
-- SSH và các tools nâng cao, khuyến cáo nên dung: | [8]
+- SSH Cơ bản:  [9]
+- SSH và các tools nâng cao, khuyến cáo nên dung:  [8]
 
 ###  Phần mềm tạo máy ảo
 - Vmware Workstation
@@ -39,3 +39,4 @@
 [7]: https://slack.com/
 [8]: https://mobaxterm.mobatek.net/
 [9]: https://www.putty.org/
+[10]: http://app.prntscr.com/ 
