@@ -6,6 +6,7 @@
 
 ### Capture màn hình 
 - Chụp ảnh màn hình trên windows: [10]
+- Chụp ảnh màn hình trên Ubuntu: [11]
 
 ### Các phần mềm dùng cho SSH 
 - SSH Cơ bản:  [9]
@@ -40,3 +41,4 @@
 [8]: https://mobaxterm.mobatek.net/
 [9]: https://www.putty.org/
 [10]: http://app.prntscr.com/ 
+[11]: https://flameshot.js.org/
