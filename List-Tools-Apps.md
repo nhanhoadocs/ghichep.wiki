@@ -19,7 +19,7 @@
 - Github desktop | Link [1]
 
 ### Công cụ vẽ các mô hình, diagram
-- Draw.io | 
+- Draw.io | [3]
 
 ## 2. Các công cụ làm việc nhóm
 ###  Quản lý task: 
