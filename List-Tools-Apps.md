@@ -18,6 +18,9 @@
 - Github | https://github.com/
 - Github desktop | Link [1]
 
+### Công cụ vẽ các mô hình, diagram
+- Draw.io | 
+
 ## 2. Các công cụ làm việc nhóm
 ###  Quản lý task: 
 - Công cụ quản lý task, issue |  https://trello.com/
@@ -29,3 +32,4 @@
 # Link
 [1]: https://github-windows.s3.amazonaws.com/GitHubSetup.exe
 [2]: http://app.prntscr.com/ 
+[3]: http://draw.io
