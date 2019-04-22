@@ -346,7 +346,7 @@ rbd snap protect {pool-name}/{images}@{snap-name}
 
 - Kiểm tra tất cả các bản snapshot của 1 volume 
 ```sh 
-rbs snap ls {pool-name}/{images}
+rbd snap ls {pool-name}/{images}
 ```
 
 - Roolback snapshot 
