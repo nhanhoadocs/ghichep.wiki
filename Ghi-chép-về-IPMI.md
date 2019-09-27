@@ -26,7 +26,7 @@ ipmitool sensor list
 - Kiểm tra thông tin IP của IMPI, kết quả trả về là IP Address dùng để điều khiển thông qua IPMI
 
 ```
-ipmitool lan print 1
+ipmitool lan print 2
 ```
 - Các lệnh kiểm tra vắn tắt thông tin của một số sensor quan trọng
 ```
