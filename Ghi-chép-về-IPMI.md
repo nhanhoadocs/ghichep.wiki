@@ -4,8 +4,11 @@
 - https://mathias-kettner.com/cms_agent_linux.html
 - https://alexsguardian.net/2019/02/22/ipmi-monitoring-via-telegraf/
 
-## Lệnh IPMICó 02 tùy chọn lệnh để làm việc với IPMI### Sử dụng freeipmiipmi-sensors### Sử dụng ipmitool#### Cài đặt
-	* Cài đặt gói IPMI trên các distro
+## Lệnh IPMICó 02 tùy chọn lệnh để làm việc với IPMI
+### Sử dụng freeipmiipmi-sensors### Sử dụng ipmitool
+
+#### Cài đặt
+- Cài đặt gói IPMI trên các distro
 
 Centos: 
 ```
@@ -30,7 +33,6 @@ ipmitool sdr type Temperature
 ipmitool sdr type Fan
 ipmitool sdr type 'Power Supply'
 ```
-
 
 - Kiểm tra thông tin ipmi từ xa bằng lệnh, lệnh này được thực hiện kiểm tra ipmi của các node ở xa, lưu ý cần cấu hình cho phép thao tác IPMI từ xa trước
 
