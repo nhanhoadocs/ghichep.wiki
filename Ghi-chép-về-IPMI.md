@@ -5,7 +5,9 @@
 - https://alexsguardian.net/2019/02/22/ipmi-monitoring-via-telegraf/
 
 ## Lệnh IPMICó 02 tùy chọn lệnh để làm việc với IPMI
-### Sử dụng freeipmiipmi-sensors### Sử dụng ipmitool
+### Sử dụng freeipmiipmi-sensors
+
+### Sử dụng ipmitool
 
 #### Cài đặt
 - Cài đặt gói IPMI trên các distro
@@ -22,6 +24,7 @@ ipmitool sensor list
 ```
 
 - Kiểm tra thông tin IP của IMPI, kết quả trả về là IP Address dùng để điều khiển thông qua IPMI
+
 ```
 ipmitool lan print 1
 ```
